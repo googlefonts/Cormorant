@@ -24,7 +24,7 @@ fontmake==3.10.0
 fontMath==0.9.4
 fontParts==0.12.3
 fontPens==0.2.4
-fonttools==4.54.1
+fonttools==4.60.2
 fs==2.4.16
 gflanguages==0.7.0
 gfsubsets==2024.9.25
